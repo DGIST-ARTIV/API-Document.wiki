@@ -1,4 +1,3 @@
-# Sample API Docs
 담당 부서 : [***]
 
 ### Docs Changelog
